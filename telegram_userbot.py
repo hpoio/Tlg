@@ -87,10 +87,6 @@ async def main():
             if not event.is_channel and not event.is_group:
                 return
 
-            # فلتر - فقط الرسائل التي تحتوي كلمات صفقات
-            if not contains_deal(message_text):
-                return
-
             print(f"\n📨 صفقة محتملة من: {chat_name}")
             print(f"   {message_text[:100]}...")
 
