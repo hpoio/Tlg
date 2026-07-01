@@ -7,7 +7,7 @@ import asyncio
 import os
 import aiohttp
 from telethon import TelegramClient, events
-
+from telethon.sessions import StringSession
 # ============================================
 # إعدادات - ضعها في Railway Environment Variables
 # ============================================
